@@ -1,0 +1,8 @@
+
+flask
+gunicorn
+numpy
+scipy
+imageio
+opencv-python-headless
+dlib
