@@ -5,4 +5,4 @@ numpy
 scipy
 imageio
 opencv-python-headless
-dlib
+dlib-bin
