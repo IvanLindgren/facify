@@ -72,6 +72,8 @@
             padding: 20px;
             border-radius: 16px;
             border: 1px solid rgba(255, 255, 255, 0.05);
+            position: relative;
+            overflow: hidden;
         }
 
         .preview-area {
@@ -96,6 +98,8 @@
 
         .file-input {
             position: absolute;
+            top: 0;
+            left: 0;
             width: 100%;
             height: 100%;
             opacity: 0;
@@ -160,17 +164,17 @@
         <div class="upload-grid">
             <div class="upload-card">
                 <h3>Текстура (Источник)</h3>
+                <input type="file" class="file-input" id="srcFile" accept="image/*">
                 <div class="preview-area" id="srcPreview">
-                    <input type="file" class="file-input" id="srcFile" accept="image/*">
-                    <div class="placeholder">Выберите изображение</div>
+                    <div class="placeholder">Нажмите для выбора</div>
                 </div>
             </div>
 
             <div class="upload-card">
                 <h3>Форма (Цель)</h3>
+                <input type="file" class="file-input" id="dstFile" accept="image/*">
                 <div class="preview-area" id="dstPreview">
-                    <input type="file" class="file-input" id="dstFile" accept="image/*">
-                    <div class="placeholder">Выберите изображение</div>
+                    <div class="placeholder">Нажмите для выбора</div>
                 </div>
             </div>
         </div>
