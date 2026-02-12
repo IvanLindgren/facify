@@ -252,6 +252,17 @@
                 btn.disabled = false;
             }
         }
+
+
+        setInterval(async () => {
+            try {
+                const response = await fetch('/health');
+                const data = await response.json();
+                console.log('Keep-alive ping:', data.status);
+            } catch (e) {
+                console.error('Ping failed:', e);
+            }
+        }, 30000); // Пинг каждые 30 секунд
     </script>
 </body>
 
